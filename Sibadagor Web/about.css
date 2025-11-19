@@ -1,0 +1,242 @@
+/* ========== RESET DASAR ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fffceb;
+  color: #222;
+  line-height: 1.7;
+}
+
+/* ===============================
+   NAVBAR (SAMA PERSIS SEPERTI HOME & MENU)
+================================ */
+header {
+  background: #ffd52c;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 0.8rem 8% !important;
+}
+
+.logo img {
+  width: 100px;
+  height: auto;
+  border-radius: 50%;
+  margin-left: 20px; /* geser logo sedikit ke kanan */
+}
+
+.nav-links {
+  display: flex !important;
+  list-style: none;
+  gap: 1.5rem;
+  justify-content: flex-end !important;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #004aad;
+  font-weight: 600;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff6600;
+}
+
+.nav-links a.active {
+  color: #ff6600;
+  border-bottom: 2px solid #ff6600;
+  padding-bottom: 2px;
+}
+
+/* Responsif (HP) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 0.8rem 5%;
+  }
+
+  .logo img {
+    width: 85px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}
+
+/* ===============================
+   ABOUT SECTION (Teks + Gambar)
+================================ */
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  padding: 5rem 10%;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+  max-width: 480px;
+  text-align: left;
+}
+
+.about-text h2 {
+  color: #004aad;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  text-align: justify;
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  color: #333;
+}
+
+.about-text ul {
+  margin-left: 1.2rem;
+  color: #333;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 575px; /* gambar lebih besar dari sebelumnya */
+  aspect-ratio: 4 / 3;
+  border-radius: 5px;
+  object-fit: cover;
+  box-shadow: 0 6px 5px rgba(0, 0, 0, 0.15);
+  margin-left: 40px;
+  transition: transform 0.3s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.05); /* efek sedikit zoom saat diarahkan */
+}
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+  .about-image img {
+    max-width: 90%; /* biar tetap muat di layar kecil */
+  }
+}
+
+/* ===============================
+   KOMITMEN
+================================ */
+.value-section {
+  background: linear-gradient(135deg, #fff6a3 0%, #ffe97a 100%);
+  border-radius: 12px;
+  padding: 3rem 10%;
+  margin: 2rem auto;
+  width: 90%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+.value-section h2 {
+  color: #004aad;
+}
+.value-section strong {
+  color: #004aad;
+}
+
+/* ===============================
+   KONTAK & SOSIAL MEDIA
+================================ */
+.contact-section {
+  text-align: center;
+  padding: 4rem 10%;
+}
+.contact-section h2{
+  color: #004aad;
+}
+
+.contact-section p {
+  font-size: 1.05rem;
+}
+
+.social-icons {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.social-icons a {
+  color: #004aad;
+  font-size: 1.5rem;
+  background-color: #ffcd00;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  background-color: #004aad;
+  color: #fff;
+  transform: translateY(-4px);
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+  background: #004aad;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+/* === language switch === */
+.language-switch {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.language-switch button {
+  background: transparent;
+  border: 2px solid #004aad;
+  color: #004aad;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.language-switch button.active {
+  background: #004aad;
+  color: #fff;
+}
+
+.language-switch button:hover {
+  background: #ffcd00;
+  color: #004aad;
+  border-color: #ffcd00;
+}

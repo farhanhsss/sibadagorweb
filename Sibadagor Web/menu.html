@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Si Badagor | Menu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="sibadagor.png" alt="Logo Si Badagor" />
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html" data-lang="nav-home">Home</a></li>
+        <li><a href="menu.html" class="active" data-lang="nav-menu">Menu</a></li>
+        <li><a href="about.html" data-lang="nav-about">About</a></li>
+      </ul>
+
+      <div class="language-switch">
+        <button id="lang-id" class="active">ID</button>
+        <button id="lang-en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MENU PAGE -->
+  <section class="menu-section">
+    <h2 data-lang="menu-title">Menu Andalan Kami</h2>
+    <div class="menu-container">
+
+      <div class="menu-card" 
+          data-title="Akana Bento Set 1"
+          data-desc="Nasi, Fish Roll, Fish Strips, Ekado, Salad + Mayo + Saus"
+          data-desc-en="Rice, Fish Roll, Fish Strips, Ekado, Salad + Mayo + Sauce"
+          data-price="25K"
+          data-image="Akana Bento Set 1(1) (1).jpeg">
+        <img src="Akana Bento Set 1(1) (1).jpeg" alt="Akana Bento Set 1">
+        <h3>Akana Bento Set 1</h3>
+        <p class="menu-desc">Nasi, Fish Roll, Fish Strips, Ekado, Salad + Mayo + Saus </p>
+        <span class="price">25K</span>
+      </div>
+
+      <div class="menu-card" 
+          data-title="Akana Bento Set 2"
+          data-desc="Nasi, Fish Teriyaki, Fish Strips, Salad + Mayo + Saus"
+          data-desc-en="Rice, Fish Teriyaki, Fish Strips, Salad + Mayo + Sauce"
+          data-price="43K"
+          data-image="Akana Bento Set 2(1).jpeg">
+        <img src="Akana Bento Set 2(1).jpeg" alt="Akana Bento Set 2">
+        <h3>Akana Bento Set 2</h3>
+        <p class="menu-desc">Nasi, Fish Teriyaki, Fish Strips, Salad + Mayo + Saus </p>
+        <span class="price">43K</span>
+      </div>
+
+      <div class="menu-card" 
+          data-title="Akana Bento Premium"
+          data-desc="Nasi, Fish Teriyaki, Fish Roll, Fish Strips, Ekado, Salad + Mayo + Saus"
+          data-desc-en="Rice, Fish Teriyaki, Fish Roll, Fish Strips, Ekado, Salad + Mayo + Sauce"
+          data-price="45K"
+          data-image="Akana Bento Premium.jpeg">
+        <img src="Akana Bento Premium.jpeg" alt="Akana Bento Premium">
+        <h3>Akana Bento Premium</h3>
+        <p class="menu-desc">Nasi, Fish Teriyaki, Fish Roll, Fish Strips, Ekado, Salad + Mayo + Saus </p>
+        <span class="price">45K</span>
+      </div>
+
+      <div class="menu-card"
+          data-title="Fish Tofu"
+          data-desc="Tofu ikan lembut dengan rasa gurih"
+          data-desc-en="Soft fish tofu with a savory taste"
+          data-price="21K"
+          data-image="Fish Tofu.jpeg">
+        <img src="Fish Tofu.jpeg" alt="Fish Tofu">
+        <h3>Fish Tofu</h3>
+        <p class="menu-desc">Tofu ikan lembut dengan rasa gurih </p>
+        <span class="price">21K</span>
+      </div>
+
+      <div class="menu-card"
+          data-title="Dory Steak"
+          data-desc="Steak ikan Dory dengan nasi dan salad segar"
+          data-desc-en="Dory fish steak with rice and fresh salad"
+          data-price="40K"
+          data-image="Steak Dory.jpeg">
+        <img src="Steak Dory.jpeg" alt="Dory Steak">
+        <h3>Dory Steak</h3>
+        <p class="menu-desc">Steak ikan Dory dengan nasi dan salad segar </p>
+        <span class="price">40K</span>
+      </div>
+
+      <!-- Modal -->
+      <div id="menuModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <img id="modalImage" src="" alt="Menu Image">
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc"></p>
+          <p><span class="modal-price-label">Harga:</span> <span id="modalPrice" class="modal-price"></span></p>
+          <a id="waButton" class="wa-button" target="_blank" data-lang="menu-detail-btn">Pesan via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p data-lang="footer">© 2025 Si Badagor — Lezat, Gurih, Bahagia!</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="language.js"></script>
+</body>
+</html>

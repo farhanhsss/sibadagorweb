@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Si Badagor | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="sibadagor.png" alt="Logo Si Badagor" />
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active" data-lang="nav-home">Halaman Utama</a></li>
+        <li><a href="menu.html" data-lang="nav-menu">Menu</a></li>
+        <li><a href="about.html" data-lang="nav-about">Tentang</a></li>
+      </ul>
+
+      <div class="language-switch">
+        <button id="lang-id" class="active">ID</button>
+        <button id="lang-en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-text">
+      <h1 data-lang="hero-title">Lezatnya Ikan & Bento Khas Si Badagor</h1>
+      <p data-lang="hero-subtitle">Hidangan siap saji berbahan dasar ikan segar — gurih, bergizi, dan mengenyangkan!</p>
+      <a href="menu.html" class="btn" data-lang="hero-btn">Lihat Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Favorit -->
+  <section class="highlight">
+    <h2 data-lang="highlight-title">Menu Favorit Kami</h2>
+    <div class="menu-grid">
+
+      <div class="menu-card"
+          data-title="Akana Bento Premium"
+          data-desc="Nasi, Fish Teriyaki, Fish Roll, Fish Strips, Ekado, Salad + Mayo + Saus"
+          data-desc-en="Rice, Fish Teriyaki, Fish Roll, Fish Strips, Ekado, Salad + Mayo + Sauce"
+          data-price="45K"
+          data-image="Akana Bento Premium.jpeg">
+        <img src="Akana Bento Premium.jpeg" alt="Akana Bento Premium">
+        <h3>Akana Bento Premium</h3>
+        <span class="price">45K</span>
+      </div>
+
+      <div class="menu-card"
+          data-title="Dory Steak"
+          data-desc="Steak ikan Dory dengan nasi dan salad segar"
+          data-desc-en="Dory Fish Steak with Rice and Fresh Salad"
+          data-price="40K"
+          data-image="Steak Dory.jpeg">
+        <img src="Steak Dory.jpeg" alt="Dory Steak">
+        <h3>Dory Steak</h3>
+        <span class="price">40K</span>
+      </div>
+
+      <div class="menu-card"
+          data-title="Fish Tofu"
+          data-desc="Tofu ikan lembut dengan rasa gurih"
+          data-desc-en="Soft Fish Tofu with a Savory Taste"
+          data-price="21K"
+          data-image="Fish Tofu.jpeg">
+        <img src="Fish Tofu.jpeg" alt="Fish Tofu">
+        <h3>Fish Tofu</h3>
+        <span class="price">21K</span>
+      </div>
+
+      <!-- Modal -->
+      <div id="menuModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <img id="modalImage" src="" alt="Menu Image">
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc"></p>
+          <span id="modalPrice" class="modal-price" data-lang="modal-price"></span>
+          <a id="waButton" class="wa-button" target="_blank" data-lang="menu-detail-btn">Pesan via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang Si Badagor -->
+  <section class="about-preview">
+    <h2 data-lang="about-title">Tentang Si Badagor</h2>
+    <p data-lang="about-desc">
+      Si Badagor menghadirkan cita rasa ikan gurih dalam aneka gorengan dan paket bento siap saji.
+      Dibuat dengan bahan segar, halal, dan penuh cinta 💛  
+      Nikmati pengalaman makan ikan yang berbeda — cepat, lezat, dan bergizi!
+    </p>
+    <a href="about.html" class="btn" data-lang="about-btn">Baca Selengkapnya</a>
+  </section>
+
+  <!-- Testimoni -->
+  <section class="testimoni">
+    <h2 data-lang="testimoni-title">Kata Mereka</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <p data-lang="testi-1">"Dory Steak-nya enak banget, lembut dan gurih! Wajib coba!"</p>
+        <span data-lang="testi-1-name">- Rina, Mahasiswa</span>
+      </div>
+      <div class="testi-card">
+        <p data-lang="testi-2">"Harga terjangkau tapi rasanya kayak resto mahal, recommended!"</p>
+        <span data-lang="testi-2-name">- Dimas, Pegawai Kantoran</span>
+      </div>
+      <div class="testi-card">
+        <p data-lang="testi-3">"Pas buat acara kantor, anak-anak juga suka banget bentonya."</p>
+        <span data-lang="testi-3-name">- Sari, HRD</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2 data-lang="contact-title">Hubungi Kami</h2>
+    <p data-lang="contact-desc">Kami siap melayani pesanan kamu dengan cepat dan hangat 💛</p>
+
+    <div class="social-icons">
+      <a href="https://wa.me/6285173102075" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://instagram.com/sibadagor" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:sibadagor@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p data-lang="footer">© 2025 Si Badagor — Lezat, Gurih, Bahagia!</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="language.js"></script>
+</body>
+</html>
